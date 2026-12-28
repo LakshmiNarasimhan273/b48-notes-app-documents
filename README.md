@@ -59,6 +59,6 @@ Based on the current implementation:
 
 > **Note:** Exact deployed URLs are not stored in the repository. Replace the placeholders below with your active deployment URLs.
 
-- **Frontend (Netlify):** `https://<your-netlify-site>.netlify.app`
-- **Backend API (Render):** `https://<your-render-service>.onrender.com`
-- **Swagger API Documentation (Render):** `https://<your-render-service>.onrender.com/api-docs`
+- **Frontend (Netlify):** `https://b48-notes-app.netlify.app/`
+- **Backend API (Render):** `https://b48-notes-app-server.onrender.com/`
+- **Swagger API Documentation (Render):** `https://b48-notes-app-server.onrender.com/api-docs`
